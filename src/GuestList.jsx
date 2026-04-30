@@ -11,7 +11,7 @@ export default function GuestList({ guests, onSelect }) {
           <li
             key={guest.id}
             onClick={() => onSelect(guest.id)}
-            style={{ cursor: "pointer", marginBottom: "10px" }}
+            className="guest-list-item"
           >
             <strong>{guest.name}</strong>
             <br />

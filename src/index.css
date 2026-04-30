@@ -86,3 +86,12 @@ button:active {
     width: 100%;
   }
 }
+
+.guest-list-item {
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.app-container {
+  padding: 20px;
+}
